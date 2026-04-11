@@ -18,7 +18,7 @@ I'm a 42 school student learning systems programming. Focused on **C and C++** r
 
 ## Let's Connect
 
-- Looking to learn, build cool things, and eventually find my first dev role
+Looking to learn, build cool things, and eventually find my first dev role
 
 ## What's Next
 
