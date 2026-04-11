@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hey, I'm Milos 👋
 
-<!--
-**mmitkovic/mmitkovic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a 42 school student learning systems programming. Focused on **C and C++**—low-level stuff that actually matters.
 
-Here are some ideas to get you started:
+## What I'm Working On
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **ft_irc** — IRC server implementation
+- **Inception** — Docker containerization
+- **transcendence** — Full-stack web project
+- Plus other 42 curriculum stuff
+
+## Languages & Tools
+
+- **C / C++** (primary focus)
+- **Docker**
+- **JavaScript / TypeScript** (learning)
+- Linux, Git, Makefiles
+
+## Let's Connect
+
+- Looking to learn, build cool things, and eventually find my first dev role
+
+## What's Next
+
+Finishing my 42 projects, then diving into something that excites me. Still figuring out what that is.
+
+
