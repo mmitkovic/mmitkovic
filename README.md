@@ -1,6 +1,6 @@
-# Hey, I'm Milos 👋
+# Hey, I'm Miloš 👋
 
-I'm a 42 school student learning systems programming. Focused on **C and C++**—low-level stuff that actually matters.
+I'm a 42 school student learning systems programming. Focused on **C and C++** right now.
 
 ## What I'm Working On
 
